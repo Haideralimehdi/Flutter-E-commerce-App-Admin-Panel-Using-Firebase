@@ -1,0 +1,126 @@
+{
+  "project_info": {
+    "project_number": "412330582670",
+    "project_id": "new-practice-170dd",
+    "storage_bucket": "new-practice-170dd.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:412330582670:android:5fce44010da7fd678b5fdf",
+        "android_client_info": {
+          "package_name": "com.example.adminpanel"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "412330582670-se5uqvj3b450g9een99a9fa89a4u8ko7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeXNAroHcUZRYB3qf5SEBJ5-ksuamMjFo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "412330582670-se5uqvj3b450g9een99a9fa89a4u8ko7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "412330582670-4fgf6jk2peo5ec82s9l424k3d9ueqo03.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.phoneoperater.RunnerTests"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:412330582670:android:5a42a84ff1c1628a8b5fdf",
+        "android_client_info": {
+          "package_name": "com.example.ecommerceapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "412330582670-d7ose9l5d54v4usr509h56t4ggni7j0a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.ecommerceapp",
+            "certificate_hash": "eca5e2ee63934c00be7e23ae442733bd28a91e9f"
+          }
+        },
+        {
+          "client_id": "412330582670-se5uqvj3b450g9een99a9fa89a4u8ko7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeXNAroHcUZRYB3qf5SEBJ5-ksuamMjFo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "412330582670-se5uqvj3b450g9een99a9fa89a4u8ko7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "412330582670-4fgf6jk2peo5ec82s9l424k3d9ueqo03.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.phoneoperater.RunnerTests"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:412330582670:android:8555cb40ac360f4c8b5fdf",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "412330582670-se5uqvj3b450g9een99a9fa89a4u8ko7.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeXNAroHcUZRYB3qf5SEBJ5-ksuamMjFo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "412330582670-se5uqvj3b450g9een99a9fa89a4u8ko7.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "412330582670-4fgf6jk2peo5ec82s9l424k3d9ueqo03.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.phoneoperater.RunnerTests"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
